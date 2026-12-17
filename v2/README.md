@@ -23,8 +23,7 @@ cd v2
 cp .env.example .env      # puis remplace chaque flag par le vrai
 cd app
 npm install
-set -a && . ../.env && set +a
-npm start
+npm run local             # lit ../.env, marche aussi sous Windows
 ```
 
 Le site est sur `http://localhost:3000`.
