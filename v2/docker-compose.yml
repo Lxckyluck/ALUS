@@ -1,0 +1,17 @@
+services:
+  alus:
+    build: ./app
+    env_file: .env
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PORT: 3000
+    volumes:
+      - alus-data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+
+volumes:
+  alus-data:

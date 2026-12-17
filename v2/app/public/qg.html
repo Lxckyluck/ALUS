@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALUS | QG des agents</title>
+    <link rel="stylesheet" href="/css/alus.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <a href="/">ALUS</a>
+      <a href="/qg.html">QG des agents</a>
+      <a href="#classement">Classement</a>
+    </nav>
+    <main class="page">
+      <h1>QG des agents</h1>
+
+      <section id="entree" hidden>
+        <div class="card">
+          <h2>Identification</h2>
+          <p class="muted">Nouvel agent ? Choisis un nom de code et un mot de passe.</p>
+          <form id="form-entree" class="inline">
+            <input name="name" placeholder="Nom de code" autocomplete="username" required />
+            <input name="password" type="password" placeholder="Mot de passe (8 caractères min.)" autocomplete="current-password" required />
+            <button type="submit" data-action="login">Se connecter</button>
+            <button type="submit" class="secondaire" data-action="register">Créer mon agent</button>
+          </form>
+          <p id="entree-message" role="status"></p>
+        </div>
+      </section>
+
+      <section id="tableau" hidden>
+        <div class="card">
+          <p>
+            Agent <strong id="agent-nom"></strong>, score : <strong id="agent-score"></strong>
+            <button id="deconnexion" class="secondaire" type="button">Se déconnecter</button>
+          </p>
+          <p>Forme du Père Noël : <span id="forme-texte"></span></p>
+          <div class="gauge" aria-hidden="true"><div id="forme-jauge" style="width: 0%"></div></div>
+        </div>
+        <div id="badges"></div>
+        <div id="actes"></div>
+      </section>
+
+      <section id="classement">
+        <h2>Classement</h2>
+        <div class="card"><table id="table-classement"></table></div>
+      </section>
+    </main>
+    <script src="/js/dom.js"></script>
+    <script src="/js/qg.js"></script>
+    <script src="/js/snow.js"></script>
+  </body>
+</html>

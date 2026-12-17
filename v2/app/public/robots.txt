@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# L'an dernier, chaque jour cachait un secret.
+# Cette année, les lutins ont appris à mieux ranger. Enfin, un peu.

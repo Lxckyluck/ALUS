@@ -1,0 +1,5 @@
+.env
+app/data/
+node_modules/
+# Les solutions et scripts de résolution ne vont pas dans le repo public
+solutions/

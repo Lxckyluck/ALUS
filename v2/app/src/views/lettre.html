@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALUS | La lettre du Père Noël</title>
+    <link rel="stylesheet" href="/css/alus.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <a href="/">ALUS</a>
+      <a href="/qg.html">QG des agents</a>
+    </nav>
+    <main class="page letter">
+      <h1>Une lettre pour toi</h1>
+      <article class="paper">
+        <p>Cher agent,</p>
+        <p>
+          C'est moi, le Père Noël. Le vrai, cette fois : l'imposteur de l'an dernier est
+          toujours en train de tricoter des chaussettes en prison, grâce à toi.
+        </p>
+        <p>
+          Je t'écris depuis mon canapé. Je me remets doucement de mes émotions et, je
+          l'avoue, d'un petit excès de bûche glacée. Trois bûches. Avec supplément crème.
+        </p>
+        <p>
+          Bref, le 24 approche et je suis un peu dans les choux. J'ai besoin de toi pour
+          l'<strong>Opération Tournée</strong> : choisir un traîneau et les meilleurs
+          lutins, retrouver mon plan de la ville (je l'ai perdu, ne dis rien à la Mère
+          Noël), et m'organiser un festin digne de ce nom après la tournée. Avec un
+          budget serré, la Mère Noël a caché la carte bleue.
+        </p>
+        <p>
+          Pour entrer au QG, il te faut ton badge d'agent provisoire. Le Lutin
+          Archiviste l'a rangé quelque part dans cette lettre. Il range tout n'importe
+          où, celui-là.
+        </p>
+        <p class="signature">Le Père Noël (en peignoir)</p>
+      </article>
+      <p class="muted">
+        Une fois le badge trouvé, soumets-le au <a href="/qg.html">QG des agents</a>.
+      </p>
+    </main>
+    <!--
+      Note du Lutin Archiviste :
+      J'ai pas mis le badge ici, c'est trop facile, tout le monde lit les commentaires.
+      Je l'ai crié dans la console, personne ne pense à écouter la console.
+    -->
+    <script>
+      console.log(
+        "%c\n     *\n    /.\\\n   /..'\\\n  /'.'.'\\\n /.''.'.'\\\n/.'.'.'.'.\\\n    |_|\n",
+        'color: #2e8b57; font-size: 14px',
+      );
+      console.log(
+        '%cOhOhOh ! Le Lutin Archiviste a rangé ton badge ici : %s',
+        'color: #c0392b; font-weight: bold',
+        {{FLAG_JSON}},
+      );
+    </script>
+    <script src="/js/snow.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALUS | La dream team</title>
+    <link rel="stylesheet" href="/css/alus.css" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <a href="/">ALUS</a>
+      <a href="/qg.html">QG des agents</a>
+    </nav>
+    <main class="page">
+      <h1>La dream team</h1>
+      <div class="paper">
+        <p>
+          Note du Père Noël : le service RH m'a envoyé 500 candidatures. 500 ! J'ai lu la
+          première et je me suis endormi.
+        </p>
+        <p>
+          Voici mon règlement. Trouve-moi les 8 lutins qu'il désigne. Tu as 10 secondes à
+          partir du moment où tu reçois les candidatures : après, je retourne me coucher.
+        </p>
+        <p class="signature">Le Père Noël (qui baille)</p>
+      </div>
+      <h2>Le service RH</h2>
+      <div class="card">
+        <p><code>GET /api/dreamteam/candidates</code> : les candidats, le règlement et ton jeton.</p>
+        <p><code>POST /api/dreamteam/submit</code> avec <code>{"token": "...", "team": [8 ids]}</code>.</p>
+        <p>
+          <button id="essayer" type="button">Recevoir les candidatures</button>
+          <span id="chrono" class="muted"></span>
+        </p>
+        <ol id="regles"></ol>
+        <pre id="apercu" hidden></pre>
+      </div>
+    </main>
+    <script src="/js/dom.js"></script>
+    <script src="/js/dreamteam.js"></script>
+    <script src="/js/snow.js"></script>
+  </body>
+</html>

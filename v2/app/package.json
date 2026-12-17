@@ -1,0 +1,20 @@
+{
+  "name": "alus-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ALUS V2 : Opération Tournée, le CTF de Noël de l'Agence des Lutins Ultra Secrète",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:solutions": "node --test \"../solutions/**/*.test.js\""
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  }
+}
