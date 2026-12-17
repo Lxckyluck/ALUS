@@ -4,11 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ALUS | Annuaire des lutins</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/css/alus.css" />
+    <script type="importmap">
+      { "imports": { "three": "/vendor/three/three.module.js", "three/addons/": "/vendor/three/addons/" } }
+    </script>
   </head>
   <body>
     <nav class="topbar">
-      <a href="/">ALUS</a>
+      <a class="brand" href="/">ALUS</a>
       <a href="/qg.html">QG des agents</a>
     </nav>
     <main class="page">
@@ -21,6 +25,6 @@
     </main>
     <script src="/js/dom.js"></script>
     <script src="/js/lutins.js"></script>
-    <script src="/js/snow.js"></script>
+    <script type="module" src="/js/3d/background.js"></script>
   </body>
 </html>

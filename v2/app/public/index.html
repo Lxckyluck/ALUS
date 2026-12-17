@@ -4,38 +4,90 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ALUS | Opération Tournée</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/mountains-of-christmas-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/css/alus.css" />
+    <script type="importmap">
+      { "imports": { "three": "/vendor/three/three.module.js", "three/addons/": "/vendor/three/addons/" } }
+    </script>
   </head>
-  <body>
+  <body class="home">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+
     <nav class="topbar">
-      <a href="/">ALUS</a>
+      <a class="brand" href="/">ALUS</a>
+      <a href="/mission/lettre">La lettre</a>
       <a href="/qg.html">QG des agents</a>
     </nav>
-    <main class="page">
-      <h1>ALUS : Opération Tournée</h1>
-      <p>L'Agence des Lutins Ultra Secrète reprend du service.</p>
-      <div class="card">
-        <p>
-          L'an dernier, tu as démasqué l'imposteur qui avait pris la place du Père Noël.
-          Les lutins te sont éternellement reconnaissants (ils t'ont même tricoté une
-          écharpe, elle gratte un peu).
-        </p>
-        <p>
-          Le souci, c'est que le Père Noël a mis du temps à se remettre de tout ça. Et
-          il a un peu trop mangé. Le 24 décembre approche et il est dans les choux.
-        </p>
-        <p>Il a besoin de toi pour :</p>
-        <ul>
-          <li>choisir un traîneau et les lutins les plus performants pour sa tournée ;</li>
-          <li>retrouver le plan de la ville qu'il a (encore) perdu ;</li>
-          <li>organiser son festin d'après-tournée avec un budget très, très serré.</li>
-        </ul>
+
+    <header class="hero">
+      <p class="kicker">Agence des Lutins Ultra Secrète présente</p>
+      <h1 class="mega" data-text="ALUS">ALUS</h1>
+      <p class="subtitle">Opération <span class="shine">Tournée</span></p>
+      <div class="countdown glass" id="countdown" aria-live="polite">
+        <div><strong data-unit="j">--</strong><span>jours</span></div>
+        <div><strong data-unit="h">--</strong><span>heures</span></div>
+        <div><strong data-unit="m">--</strong><span>minutes</span></div>
+        <div><strong data-unit="s">--</strong><span>secondes</span></div>
       </div>
-      <p>
-        <a class="button" href="/mission/lettre">Lire la lettre du Père Noël</a>
-        <a class="button" href="/qg.html">Entrer au QG</a>
-      </p>
+      <p class="countdown-label" id="countdown-label">avant le décollage du traîneau</p>
+      <div class="cta">
+        <a class="button glow" href="/mission/lettre">Lire la lettre du Père Noël</a>
+        <a class="button ghost" href="/qg.html">Entrer au QG</a>
+      </div>
+      <a class="scroll-hint" href="#histoire" aria-label="Lire la suite">
+        <span></span>
+      </a>
+    </header>
+
+    <main class="page">
+      <section id="histoire" class="glass story reveal">
+        <h2>Le Père Noël est dans les choux</h2>
+        <p>
+          L'an dernier, tu as démasqué l'imposteur qui avait pris sa place. Les lutins te
+          sont éternellement reconnaissants : ils t'ont même tricoté une écharpe (elle gratte).
+        </p>
+        <p>
+          Le souci, c'est que le Père Noël a mis du temps à s'en remettre. Et il a un peu trop
+          mangé. Trois bûches. Avec supplément crème. Le 24 décembre approche, et il a besoin de toi.
+        </p>
+      </section>
+
+      <section class="acts">
+        <article class="glass tilt reveal">
+          <span class="act-number">Acte 1</span>
+          <h3>Le grand recrutement</h3>
+          <p>Choisir le traîneau le plus rapide du Pôle Nord et recruter la meilleure équipe de lutins.</p>
+          <p class="tags"><span class="tag">Web</span><span class="tag">Programmation</span></p>
+        </article>
+        <article class="glass tilt reveal">
+          <span class="act-number">Acte 2</span>
+          <h3>Le plan perdu</h3>
+          <p>Le Père Noël a perdu son plan de la ville. Encore. Retrouve-le avant le 24.</p>
+          <p class="tags"><span class="tag">Stéganographie</span><span class="tag">Crypto</span><span class="tag">Web</span></p>
+        </article>
+        <article class="glass tilt reveal">
+          <span class="act-number">Acte 3</span>
+          <h3>Le festin</h3>
+          <p>Une salle, des courses, des animateurs, et 150 € de budget. Bonne chance.</p>
+          <p class="tags"><span class="tag">Web</span><span class="tag">Crypto</span><span class="tag">Programmation</span></p>
+        </article>
+      </section>
+
+      <section class="glass final reveal">
+        <span class="act-number">Final</span>
+        <h3>Le Grimoire des Actions v2</h3>
+        <p>Quelqu'un a saboté le traîneau et vidé le budget. Les trois fragments de clé que tu auras récoltés révéleront le coupable.</p>
+        <a class="button glow" href="/qg.html">Commencer la mission</a>
+      </section>
+
+      <p class="easter muted">Astuce d'agent : le sapin réagit quand on le touche.</p>
     </main>
-    <script src="/js/snow.js"></script>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="/js/home-ui.js"></script>
+    <script type="module" src="/js/3d/home.js"></script>
   </body>
 </html>

@@ -29,6 +29,11 @@ function createApp({ db, secrets, config }) {
   app.use(createDossiersRouter(deps));
   app.use(createDreamteamRouter(deps));
 
+  // Three.js servi depuis node_modules : pas de CDN, le site marche hors ligne.
+  const threeDir = path.dirname(require.resolve('three'));
+  app.use('/vendor/three/addons', express.static(path.join(threeDir, '..', 'examples', 'jsm'), { maxAge: '7d' }));
+  app.use('/vendor/three', express.static(threeDir, { maxAge: '7d' }));
+
   app.use(express.static(path.join(__dirname, '..', 'public'), { extensions: ['html'] }));
 
   app.use((req, res) => {
